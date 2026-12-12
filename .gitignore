@@ -3,3 +3,6 @@ backend/node_modules/
 cobol/shopping
 .DS_Store
 .env
+
+node_modules/
+/cobol/shopping

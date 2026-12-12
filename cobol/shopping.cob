@@ -40,12 +40,12 @@ PROCESS-ITEM.
         INTO ITEM-ID QTY-TEXT
     END-UNSTRING
 
-    IF QTY-TEXT IS NOT NUMERIC
+    IF FUNCTION TRIM(QTY-TEXT) IS NOT NUMERIC
         DISPLAY "ERROR|Quantity must be a positive whole number."
         STOP RUN
     END-IF
 
-    MOVE QTY-TEXT TO QTY
+    COMPUTE QTY = FUNCTION NUMVAL(QTY-TEXT)
     IF QTY = ZERO
         DISPLAY "ERROR|Quantity must be greater than zero."
         STOP RUN
