@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOLEHUB — sneakers for every step.">
+  <title>SOLEHUB | Find Your Next Pair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">SOLE<span>HUB</span><i>.</i></a>
+    <nav><a href="#shop">Shop</a><a href="#about">About</a></nav>
+    <a class="cart-link" href="#cart">Your bag <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE NEXT STEP STARTS HERE</p>
+        <h1>Find your<br><span>next pair.</span></h1>
+        <p class="hero-description">Everyday icons. Fresh colorways. Made for wherever life takes you.</p>
+        <a class="primary-button" href="#shop">Explore sneakers <span>↗</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85" alt="Red sneaker">
+        <span class="art-label">STEP INTO<br>YOUR STYLE</span>
+      </div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Fresh picks<span>.</span></h2></div>
+        <p class="section-note">Good shoes. Better days.</p>
+      </div>
+      <div id="product-grid" class="product-grid">
+        <p class="loading">Loading sneakers from the store API…</p>
+      </div>
+    </section>
+
+    <section class="checkout-section" id="cart">
+      <div class="cart-panel">
+        <div class="section-heading compact">
+          <div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Your bag<span>.</span></h2></div>
+        </div>
+        <div id="cart-items"><p class="empty-cart">Your bag is waiting for a fresh pair.</p></div>
+      </div>
+      <aside class="summary-panel">
+        <h3>Order summary</h3>
+        <div class="summary-line"><span>Items subtotal</span><strong id="subtotal">₱0.00</strong></div>
+        <div class="summary-line"><span>Shipping</span><span>Calculated at checkout</span></div>
+        <div class="summary-total"><span>Estimated total</span><strong id="total">₱0.00</strong></div>
+        <button id="checkout-button" class="primary-button checkout-button" disabled>Place order <span>↗</span></button>
+        <p class="checkout-note">Your order is calculated and validated by our COBOL backend.</p>
+        <div id="checkout-result" role="status" aria-live="polite"></div>
+      </aside>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">BUILT FOR EVERY STEP</p>
+      <h2>Not just a shoe.<br>A whole <span>feeling.</span></h2>
+      <p>SOLEHUB brings together everyday comfort and standout style. Pick your pair and let the next chapter begin.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">SOLE<span>HUB</span><i>.</i></a><p>© 2026 SOLEHUB. Demo shopping project powered by Node.js + COBOL.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

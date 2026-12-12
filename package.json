@@ -1,0 +1,13 @@
+{
+  "name": "solehub",
+  "version": "1.0.0",
+  "description": "SOLEHUB sneaker store with a Node API and GnuCOBOL order processor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
